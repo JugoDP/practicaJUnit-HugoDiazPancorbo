@@ -42,4 +42,10 @@ public class CirculoTest {
     Circulo c = new Circulo(5.0); 
     assertEquals(5.0, c.getRadio(), 0.0);
     }
+    @Test
+    public void testSetRadio() {
+    Circulo c = new Circulo(5.0);
+    c.setRadio(10.0); // Cambiamos el valor
+    assertEquals(10.0, c.getRadio(), 0.0);
+    }
 }
