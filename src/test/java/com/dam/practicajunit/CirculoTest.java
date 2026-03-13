@@ -60,4 +60,10 @@ public class CirculoTest {
     double esperado = 2 * Math.PI * 2.0; 
     assertEquals(esperado, c.calcularPerimetro(), 0.01);
     }
+    @Test
+    public void testMostrarRadio() {
+    Circulo c = new Circulo(4.0);
+    c.mostrarRadio(); 
+    assertEquals(4.0, c.getRadio(), 0.0);
+}
 }
