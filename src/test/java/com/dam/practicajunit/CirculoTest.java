@@ -48,4 +48,10 @@ public class CirculoTest {
     c.setRadio(10.0); // Cambiamos el valor
     assertEquals(10.0, c.getRadio(), 0.0);
     }
+    @Test
+    public void testCalcularArea() {
+    Circulo c = new Circulo(1.0);
+    double esperado = Math.PI; 
+    assertEquals(esperado, c.calcularArea(), 0.0);
+    }
 }
